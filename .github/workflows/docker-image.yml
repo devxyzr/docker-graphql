@@ -33,7 +33,7 @@ jobs:
 
     - name: push docker image
       run: |
-        docker push  rcuartas/docker_graphql:0.0.2 .
+        docker push rcuartas/docker_graphql:0.0.2 .
 
 
         
