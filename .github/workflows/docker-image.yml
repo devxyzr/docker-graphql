@@ -27,5 +27,17 @@ jobs:
         docker login -u $DOCKER_USER -p $DOCKER_PASSWORD
         echo "logged in"
         
+    - name: build docker image
+      run: |
+        docker build -t rcuartas/docker_graphql:0.0.2 .
+
+    - name: push docker image
+      run: |
+        docker push  rcuartas/docker_graphql:0.0.2 .
+
+
+        
+      
+        
     # - name: Build the Docker image
     #   run: docker build . --file Dockerfile --tag my-image-name:$(date +%s)
