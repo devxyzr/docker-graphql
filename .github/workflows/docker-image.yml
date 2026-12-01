@@ -24,7 +24,7 @@ jobs:
       with:
         major_pattern: "major:"
         minior_pattern: "minior:"
-        format: "${major}.${minor}.${patch}-prerelease${increment}"
+        version_format: "${major}.${minor}.${patch}-prerelease${increment}"
       
     - name: docker login
       env:
